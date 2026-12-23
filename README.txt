@@ -1,4 +1,4 @@
-ARES LOGIN LAB — TERMUX SETUP
+YOUR OWN LOGIN PAGE - TERMUX
 =============================
 
 1) Install Termux packages:
